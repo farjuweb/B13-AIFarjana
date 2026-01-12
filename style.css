@@ -1,0 +1,111 @@
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 120px;
+    padding-right: 120px;
+    justify-content: space-between;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-button{
+    background-color: #30B868;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    color: #ffff;
+}
+
+/* banner start */
+.dot{
+    width: 10px;
+    height: 10px;
+    background: #30B868;
+    border-radius: 50%;
+}
+
+.banner{
+    background-image: url(./assets/hero-bg.png);
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+/* notes :start */
+.notes{
+    text-align: center;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: #f3f3f3;
+}
+
+.cards{
+    display: flex;
+    margin: auto;
+    padding: 20px;
+    margin-left: 120px;
+    margin-right: 120px;
+    gap: 50px;
+    justify-content: space-between;
+   
+    
+}
+
+ .cards img{
+    border-radius: 50%;
+    background-color: red;
+    padding: 10px;
+}
+
+.card{
+    
+    background-color: #ffffff;
+    border-radius: 10px;
+    width: 600px;
+    padding: 50px 20px 50px 20px;
+    
+}
+
+.brain{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 100px 50px 100px;
+    gap: 100px;
+    align-items: center;
+}
+
+.early{
+    text-align: center;
+    background-color: #edefee;
+}
+
+.early button{
+    background-color: #30B868;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    color: #ffff;
+}
+
+footer{
+    background-color: #230738;
+    padding: 120px 120px 60px 120px;
+}
+
+.foot{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: flex-start;
+    color: #ffff;
+    gap: 50px;
+    padding-bottom: 30px;
+    border-bottom: 0.1px solid #3c3956;
+}
